@@ -11,3 +11,7 @@ GitHub Pages の CORS 許可(`Access-Control-Allow-Origin: *`)を使って
 
 **原本はアプリ側リポジトリ**。ここは手で編集せず、`npm run listing:all` で
 再生成したものをコピーすること。
+
+`2026-10-16/` の2枚(特集メディア・購入者ページ)は、事業ドキュメント側
+`shopify-receipt/05_集客/リスティング改訂案_2026-10-16/` の生成スクリプトで作ったもの
+(領収書の紙面は本番と同じ `generateReceiptPdf()` で生成)。
