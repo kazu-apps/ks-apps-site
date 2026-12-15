@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>特定商取引法に基づく表記 - K's Apps</title>
+<meta name="description" content="K's Apps が提供する Shopify アプリと業務用 Web ツールの、特定商取引法に基づく表記です。">
+<link rel="canonical" href="https://ks-apps.org/tokushoho.html">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Helvetica,Arial,sans-serif' font-weight='700' fill='%23fff' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#ffffff; --bg-soft:#f6f7f5; --fg:#1c1f1d; --fg-muted:#5b615d;
+  --line:#e2e5e1; --accent:#1f6f5c; --accent-soft:#e8f1ed;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14171a; --bg-soft:#1b1f22; --fg:#e8ebe9; --fg-muted:#a3aba6;
+    --line:#2b3134; --accent:#68c3a6; --accent-soft:#1d2a26;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif;
+  font-size:16px; line-height:1.85; letter-spacing:.01em;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+a{color:var(--accent)}
+a:hover{text-decoration:none}
+
+header{border-bottom:1px solid var(--line);padding:22px 0}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:19px;letter-spacing:.02em;color:var(--fg);text-decoration:none}
+.mark{width:32px;height:32px;border-radius:9px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:18px;font-weight:700;flex:none}
+
+.hero{padding:64px 0 12px}
+.hero h1{font-size:29px;line-height:1.5;margin:0 0 18px;letter-spacing:.01em}
+.hero p{font-size:17px;color:var(--fg-muted);margin:0;max-width:34em;text-wrap:pretty;word-break:auto-phrase}
+
+section{padding:46px 0}
+section + section{border-top:1px solid var(--line)}
+h2{font-size:20px;margin:0 0 10px;letter-spacing:.02em}
+.lede{color:var(--fg-muted);margin:0 0 24px}
+
+.card{background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{margin:0 0 6px;font-size:19px;line-height:1.55}
+.card .sub{margin:0 0 20px;color:var(--fg-muted);font-size:15px}
+
+ul.feat{list-style:none;margin:0 0 22px;padding:0}
+ul.feat li{position:relative;padding:0 0 0 26px;margin:0 0 14px}
+ul.feat li:last-child{margin-bottom:0}
+ul.feat li::before{content:"";position:absolute;left:4px;top:.72em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+ul.feat b{font-weight:700}
+
+.price{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.tag{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:5px 15px;font-size:14px;color:var(--fg-muted)}
+.tag b{color:var(--fg)}
+
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;
+  padding:13px 26px;border-radius:10px;font-size:15px}
+.btn:hover{opacity:.9}
+.after-btn{margin:14px 0 0;font-size:14px;color:var(--fg-muted)}
+
+ol.posts{list-style:none;margin:0;padding:0}
+ol.posts li{padding:13px 0;border-bottom:1px solid var(--line)}
+ol.posts li:last-child{border-bottom:none}
+ol.posts a{text-decoration:none;font-weight:600}
+ol.posts a:hover{text-decoration:underline}
+ol.posts .src{display:inline-block;font-size:12px;color:var(--fg-muted);border:1px solid var(--line);
+  border-radius:5px;padding:1px 7px;margin-right:9px;vertical-align:1px;font-weight:400}
+
+ul.tools{list-style:none;margin:0;padding:0}
+ul.tools li{padding:20px 0;border-bottom:1px solid var(--line)}
+ul.tools li:first-child{padding-top:0}
+ul.tools li:last-child{border-bottom:none;padding-bottom:0}
+ul.tools h3{margin:0 0 4px;font-size:18px;line-height:1.55}
+ul.tools h3 a{text-decoration:none}
+ul.tools h3 a:hover{text-decoration:underline}
+ul.tools p{margin:0 0 6px}
+ul.tools .fee{font-size:14px;color:var(--fg-muted)}
+.note{margin:18px 0 0;font-size:14px;color:var(--fg-muted)}
+
+dl.info{margin:0;display:grid;grid-template-columns:8.5em 1fr;gap:12px 18px}
+dl.info dt{color:var(--fg-muted);font-size:15px}
+dl.info dd{margin:0}
+@media (max-width:520px){
+  .hero h1{font-size:24px}
+  dl.info{grid-template-columns:1fr;gap:2px 0}
+  dl.info dd{margin:0 0 14px}
+}
+
+footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--fg-muted);font-size:14px}
+footer a{color:var(--fg-muted)}
+</style>
+<style>
+.legal{padding-top:48px;padding-bottom:56px}
+.legal h1{font-size:24px;line-height:1.5;margin:0 0 10px}
+table{width:100%;border-collapse:collapse;margin:0 0 8px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{width:11em;color:var(--fg-muted);font-weight:600}
+table.list th{width:auto;color:var(--fg)}
+table.list thead th{color:var(--fg-muted);font-weight:600;font-size:14px}
+@media (max-width:560px){
+  table.kv th,table.kv td{display:block;width:auto;padding:4px 0}
+  table.kv th{padding-top:14px;border-bottom:none}
+  table.kv td{padding-bottom:14px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">K</span>K&#39;s Apps</a>
+  </div>
+</header>
+
+<main class="wrap legal">
+  <h1>特定商取引法に基づく表記</h1>
+  <p class="lede">K&#39;s Apps が提供する有料のアプリ・Web ツールに共通する表記です。サービスごとの料金や条件は、下の「サービス別の料金」と各サービスの表記をご覧ください。内容が異なる場合は、各サービスの表記が優先します。</p>
+
+  <table class="kv">
+    <tbody>
+      <tr><th>販売業者</th><td>K&#39;s Apps(個人事業)</td></tr>
+      <tr><th>運営統括責任者</th><td>ご請求があった場合、遅滞なく開示します。</td></tr>
+      <tr><th>所在地</th><td>ご請求があった場合、遅滞なく開示します。</td></tr>
+      <tr><th>電話番号</th><td>ご請求があった場合、遅滞なく開示します。お問い合わせはメールでお受けしています。</td></tr>
+      <tr><th>メールアドレス</th><td><a href="mailto:admin@ks-apps.org">admin@ks-apps.org</a></td></tr>
+      <tr><th>開示のご請求</th><td>上記メールアドレスまでご連絡ください。</td></tr>
+      <tr><th>販売価格</th><td>各サービスのページに表示しています(すべて税込)。</td></tr>
+      <tr><th>商品代金以外の必要料金</th><td>インターネット接続料金・通信料金はお客様のご負担です。</td></tr>
+      <tr><th>お支払い方法</th><td>クレジットカード(決済は Stripe が行います)。K&#39;s 領収書は Shopify の請求に含めてお支払いいただきます。</td></tr>
+      <tr><th>お支払い時期</th><td>買い切りの商品はご購入時にお支払いいただきます。月額・年額のプランはお申し込み時に初回分を、以降は更新日ごとに自動でお支払いいただきます。</td></tr>
+      <tr><th>提供時期</th><td>お支払いの完了後、すぐにご利用いただけます。ダウンロード商品は、お支払い完了後の画面からダウンロードできます。</td></tr>
+      <tr><th>返品・キャンセル</th><td>デジタル商品・オンラインサービスの性質上、ご購入後の返品・返金はお受けしていません(法令で認められる場合を除きます)。月額・年額のプランはいつでも解約でき、お支払い済みの期間の終わりまでご利用いただけます。日割りでの返金はありません。</td></tr>
+      <tr><th>動作環境</th><td>Chrome・Edge・Safari・Firefox の最新版。各サービスのページもあわせてご確認ください。</td></tr>
+    </tbody>
+  </table>
+
+  <section id="prices" style="padding:40px 0 0">
+    <h2>サービス別の料金(税込)</h2>
+    <table class="list">
+      <thead><tr><th>サービス</th><th>料金</th><th>個別の表記</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://jitensha.ks-apps.org/">自転車通勤台帳</a></td><td>5 人まで無料。有料プランは 1 人あたり月額 100 円(最低 30 人・月額 3,000 円)</td><td><a href="https://jitensha.ks-apps.org/legal/tokushoho">表記</a></td></tr>
+        <tr><td><a href="https://dbs.ks-apps.org/">DBS台帳</a></td><td>無料プランあり。有料プランは月額 980 円または年額 9,800 円</td><td><a href="https://dbs.ks-apps.org/legal/tokushoho/">表記</a></td></tr>
+        <tr><td><a href="https://led.ks-apps.org/">蛍光灯かえどき台帳</a></td><td>1 物件まで無料。交換計画レポートは 1 物件 500 円</td><td><a href="https://led.ks-apps.org/legal/tokushoho.html">表記</a></td></tr>
+        <tr><td><a href="https://stresscheck.ks-apps.org/">ストレスチェック準備キット</a></td><td>1 社 3,000 円(買い切り)</td><td><a href="https://stresscheck.ks-apps.org/legal/tokushoho">表記</a></td></tr>
+        <tr><td><a href="https://apps.shopify.com/ks-receipt">K&#39;s 領収書(Shopify アプリ)</a></td><td>無料プラン(月 15 枚まで)、Pro 月額 $6.99、Plus 月額 $14.99。Shopify の請求に含まれます</td><td>Shopify App Store の掲載ページ</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © K&#39;s Apps　·　<a href="/">トップ</a>　·　<a href="/tokushoho.html">特定商取引法に基づく表記</a>　·　<a href="mailto:admin@ks-apps.org">お問い合わせ</a>
+  </div>
+</footer>
+
+</body>
+</html>
