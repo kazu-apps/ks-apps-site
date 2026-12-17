@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>親の期限ノート｜要介護認定・負担割合証・資格確認書の更新を通知する Android アプリ</title>
+<meta name="description" content="離れて暮らす親の要介護認定、介護保険負担割合証、資格確認書、運転免許、マイナンバーカードの電子証明書などの期限を控え、手続きを始められる日と期限の前に通知する Android アプリです。書類を撮ると有効期限を読み取ります。データは端末の中だけ。">
+<link rel="canonical" href="https://ks-apps.org/oyakigen/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="親の期限ノート">
+<meta property="og:description" content="要介護認定の更新、60日前に知らせます。離れて暮らす親の、期限のある書類を控えておく Android アプリ。">
+<meta property="og:url" content="https://ks-apps.org/oyakigen/">
+<meta property="og:locale" content="ja_JP">
+<meta name="theme-color" content="#22325a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='22' fill='%2322325a'/%3E%3Cpath fill='%23fff' d='M20 52h68v4H20zM20 44h4v20h-4z'/%3E%3Crect x='46' y='44' width='32' height='20' rx='4' fill='%23e0553b'/%3E%3Cpath fill='%23fff' d='M78 34h5v40h-5z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/oyakigen/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="page">
+    <a class="app" href="/oyakigen/">
+      <svg width="30" height="30" viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" fill="#22325a"/><path fill="#fff" d="M20 52h68v4H20zM20 44h4v20h-4z"/><rect x="46" y="44" width="32" height="20" rx="4" fill="#e0553b"/><path fill="#fff" d="M78 34h5v40h-5z"/></svg>
+      親の期限ノート
+    </a>
+    <a class="maker" href="/">K&#39;s Apps</a>
+  </div>
+</header>
+
+<main>
+  <div class="page hero">
+    <h1>要介護認定の更新、<br>60日前に知らせます。</h1>
+    <p class="lede">離れて暮らす親の、期限のある書類を控えておく Android アプリです。書類を撮れば有効期限を読み取り、手続きを始められる日と期限の前に、あなたのスマートフォンへ通知します。</p>
+
+    <figure class="ruler" id="ruler" aria-describedby="ruler-cap">
+      <div class="scale" aria-hidden="true"><span class="today">今日</span></div>
+
+      <div class="who"><b>母</b><span>さいたま市</span></div>
+      <ul>
+        <li data-days="52" data-lead="60">
+          <div class="row"><span class="name">要介護・要支援認定</span><span class="when"><b class="st action">手続きの時期</b><span class="date">2027/2/5まで</span>　<span class="left">あと52日</span></span></div>
+          <div class="bar" aria-hidden="true"></div>
+        </li>
+        <li data-fixed="07-31" data-lead="14">
+          <div class="row"><span class="name">介護保険負担割合証</span><span class="when"><b class="st ok">まだ先</b><span class="date">2027/7/31まで</span>　<span class="left">あと228日</span></span></div>
+          <div class="bar" aria-hidden="true"></div>
+        </li>
+        <li data-fixed="07-31" data-lead="14">
+          <div class="row"><span class="name">資格確認書（後期高齢者医療）</span><span class="when"><b class="st ok">まだ先</b><span class="date">2027/7/31まで</span>　<span class="left">あと228日</span></span></div>
+          <div class="bar" aria-hidden="true"></div>
+        </li>
+      </ul>
+
+      <div class="who"><b>父</b><span>さいたま市</span></div>
+      <ul>
+        <li data-days="21" data-lead="90">
+          <div class="row"><span class="name">マイナンバーカードの電子証明書</span><span class="when"><b class="st action">手続きの時期</b><span class="date">2027/1/5まで</span>　<span class="left">あと21日</span></span></div>
+          <div class="bar" aria-hidden="true"></div>
+        </li>
+        <li data-days="200" data-lead="180">
+          <div class="row"><span class="name">運転免許証</span><span class="when"><b class="st ok">まだ先</b><span class="date">2027/7/3まで</span>　<span class="left">あと200日</span></span></div>
+          <div class="bar" aria-hidden="true"></div>
+        </li>
+        <li data-days="420" data-lead="60">
+          <div class="row"><span class="name">要介護・要支援認定</span><span class="when"><b class="st ok">まだ先</b><span class="date">2028/2/8まで</span>　<span class="left">あと420日</span></span></div>
+          <div class="bar" aria-hidden="true"></div>
+        </li>
+      </ul>
+      <figcaption id="ruler-cap">アプリの一覧画面の見本です。左端が今日で、右端が1年後。<i class="k-action"></i>いま手続きができる期間、<i class="k-later"></i>これから手続きができる期間、<i class="k-end"></i>期限の日。</figcaption>
+    </figure>
+
+    <div class="cta">
+      <a class="button" href="mailto:admin@ks-apps.org?subject=%E8%A6%AA%E3%81%AE%E6%9C%9F%E9%99%90%E3%83%8E%E3%83%BC%E3%83%88%20%E3%83%86%E3%82%B9%E3%82%BF%E3%83%BC%E5%BF%9C%E5%8B%9F&amp;body=Google%20Play%20%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%20Gmail%20%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%EF%BC%9A%0A">メールでテスターに応募する</a>
+      <p class="muted small">Google Play で公開の準備中です。</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="page">
+      <h2>登録できる書類と、知らせ始める時期</h2>
+      <div class="table-wrap">
+        <table class="stack">
+          <thead><tr><th scope="col">書類</th><th scope="col">期限の決まり方（一般的な例）</th><th scope="col">知らせ始める時期</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">要介護・要支援認定</th><td data-label="期限の決まり方（一般的な例）">更新後の有効期間は原則12か月（3〜48か月）</td><td data-label="知らせ始める時期">期限の60日前。更新の申請ができる時期</td></tr>
+            <tr><th scope="row">介護保険負担割合証</th><td data-label="期限の決まり方（一般的な例）">8月1日から翌年の7月31日まで。7月中旬以降に新しい証が届く</td><td data-label="知らせ始める時期">7月17日ごろ。新しい証が届いたか確かめる</td></tr>
+            <tr><th scope="row">介護保険負担限度額認定証</th><td data-label="期限の決まり方（一般的な例）">8月1日から翌年の7月31日まで。毎年の申請が必要</td><td data-label="知らせ始める時期">6月16日ごろ。案内が届く時期</td></tr>
+            <tr><th scope="row">資格確認書（後期高齢者医療・国民健康保険）</th><td data-label="期限の決まり方（一般的な例）">多くの自治体で7月31日まで。7月中に新しいものが届く</td><td data-label="知らせ始める時期">7月17日ごろ</td></tr>
+            <tr><th scope="row">限度額適用認定証</th><td data-label="期限の決まり方（一般的な例）">7月31日まで。マイナ保険証を使う人は更新が要らない場合がある</td><td data-label="知らせ始める時期">7月1日ごろ</td></tr>
+            <tr><th scope="row">運転免許証</th><td data-label="期限の決まり方（一般的な例）">免許証に書かれた日まで。70歳以上は更新の前に高齢者講習</td><td data-label="知らせ始める時期">期限の6か月前。講習を受けられる時期</td></tr>
+            <tr><th scope="row">マイナンバーカードの電子証明書</th><td data-label="期限の決まり方（一般的な例）">発行から5回目の誕生日まで</td><td data-label="知らせ始める時期">期限の3か月前</td></tr>
+            <tr><th scope="row">マイナンバーカード（カード本体）</th><td data-label="期限の決まり方（一般的な例）">カードに書かれた日まで</td><td data-label="知らせ始める時期">期限の3か月前</td></tr>
+            <tr><th scope="row">精神障害者保健福祉手帳</th><td data-label="期限の決まり方（一般的な例）">2年ごとに更新</td><td data-label="知らせ始める時期">期限の3か月前</td></tr>
+            <tr><th scope="row">自立支援医療受給者証（精神通院）</th><td data-label="期限の決まり方（一般的な例）">1年ごとに更新</td><td data-label="知らせ始める時期">期限の3か月前</td></tr>
+            <tr><th scope="row">そのほかの書類</th><td data-label="期限の決まり方（一般的な例）">自分で入力</td><td data-label="知らせ始める時期">期限の30日前</td></tr>
+          </tbody>
+          <caption>知らせ始める時期はアプリの初期値で、書類ごとに変えられます。そのあと期限の30日前・7日前・当日にも知らせます。期限や手続きの時期は自治体によって異なります。</caption>
+        </table>
+      </div>
+      <p>書類ごとに「どこで、何を持って更新するか」の一般的な目安と、親が住んでいる市区町村の案内ページを探すリンクを表示します。</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="page">
+      <h2>書類を撮ると、有効期限を読み取ります</h2>
+      <div class="scan" aria-label="読み取る書類の見本">
+        介護保険　要介護認定結果通知書<br>
+        要介護状態区分　要介護２<br>
+        認定年月日　令和７年１月２０日<br>
+        認定の有効期間　令和７年２月１日から<span class="hit">令和９年１月３１日</span>まで
+      </div>
+      <p class="picked">読み取った候補：<b>2027年1月31日(日)（令和9年）</b></p>
+      <p>和暦も西暦も読み取り、「有効期間」「まで」の近くにある日付を先に出します。生年月日や交付日は後ろに回します。違っていたら、候補から選び直すか手で直せます。</p>
+      <p>読み取りはスマートフォンの中だけで行い、撮った写真は読み取りが終わるとすぐに消します。写真を外へ送ることはありません。</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="page">
+      <h2>きょうだいに、そのまま送れます</h2>
+      <p>一覧を文章か画像にして、LINE やメールで送れます。誰がどの手続きをするか、相談するときの下書きにしてください。</p>
+      <div class="share" id="share">【親の期限ノート】2026/12/15 時点
+
+■ 母（さいたま市）
+★要介護・要支援認定：2027/2/5まで（あと52日・手続きの時期）
+・介護保険負担割合証：2027/7/31まで（あと228日・まだ先）／手続きは2027/7/17から
+・資格確認書（後期高齢者医療）：2027/7/31まで（あと228日・まだ先）／手続きは2027/7/17から</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="page">
+      <h2>料金</h2>
+      <dl class="kv">
+        <dt>無料</dt><dd>親1人、書類3件まで。通知、写真からの読み取り、共有を含め、すべての機能を使えます。</dd>
+        <dt>制限なし版</dt><dd>買い切り 600円（予定）。親を何人でも、書類を何件でも登録できます。月額料金はかかりません。</dd>
+        <dt>お支払い</dt><dd>Google Play のアプリ内購入です。</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="tester">
+    <div class="page">
+      <h2>テスターを募集しています</h2>
+      <p>Google Play での公開の前に、14日間使ってくださる方を探しています。Android のスマートフォンと Google アカウントがあれば参加できます。</p>
+      <p>応募のメールに、Google Play で使っている Gmail のアドレスを書いてください。テスト版の入れ方をメールでお送りします。</p>
+      <p><a href="mailto:admin@ks-apps.org?subject=%E8%A6%AA%E3%81%AE%E6%9C%9F%E9%99%90%E3%83%8E%E3%83%BC%E3%83%88%20%E3%83%86%E3%82%B9%E3%82%BF%E3%83%BC%E5%BF%9C%E5%8B%9F&amp;body=Google%20Play%20%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%20Gmail%20%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%EF%BC%9A%0A">admin@ks-apps.org にメールで応募する</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="page">
+      <h2>解説記事</h2>
+      <dl class="qa">
+        <dt><a href="/oyakigen/kaigo-nintei-koshin/">要介護認定の更新はいつから？ 離れて住む家族が控えておく日付</a></dt>
+        <dd>更新の申請は有効期間が終わる60日前から。結果が出るまでの日数と、誰が申請できるか。</dd>
+        <dt><a href="/oyakigen/shichigatsu-shorui/">7月31日に切れる、介護と医療の書類</a></dt>
+        <dd>負担割合証、負担限度額認定証、資格確認書、限度額適用認定証。毎年7月に何が届き、何を申請するか。</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="page">
+      <h2>よくある質問</h2>
+      <dl class="qa">
+        <dt>親のスマートフォンに入れるアプリですか</dt>
+        <dd>いいえ。書類の期限を見守る家族のスマートフォンに入れて使います。親がスマートフォンを持っていなくても使えます。</dd>
+        <dt>きょうだいで同じ一覧を見られますか</dt>
+        <dd>今は、一覧を文章や画像にして送る形です。自動で同じ内容にそろえる機能は、今後の課題です。</dd>
+        <dt>機種を変えたら、登録した内容はどうなりますか</dt>
+        <dd>Android の「Google によるバックアップ」が有効なら、登録内容もバックアップされ、同じ Google アカウントで新しい端末にアプリを入れると戻ります。書類の写真は保存していません。</dd>
+        <dt>iPhone で使えますか</dt>
+        <dd>今は Android だけです。</dd>
+        <dt>役所への手続きを代わりにしてくれますか</dt>
+        <dd>いいえ。期限と手続きの時期を知らせるアプリです。手続きは、届いた案内と自治体の窓口でご確認ください。</dd>
+        <dt>自治体によって期限が違うのでは</dt>
+        <dd>はい、違うことがあります。アプリの案内は一般的な目安で、期限も知らせる時期も書類ごとに変えられます。</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="page">
+    <ul>
+      <li><a href="/oyakigen/privacy/">プライバシーポリシー</a></li>
+      <li><a href="/oyakigen/terms/">利用規約</a></li>
+      <li><a href="/oyakigen/tokushoho/">特定商取引法に基づく表記</a></li>
+      <li><a href="/oyakigen/flyer.pdf">紹介チラシ（PDF、A4）</a></li>
+      <li><a href="mailto:admin@ks-apps.org">お問い合わせ（admin@ks-apps.org）</a></li>
+      <li><a href="/">K&#39;s Apps</a></li>
+    </ul>
+    <p>親の期限ノートは、国・自治体・保険者とは関係のない、個人の開発者によるアプリです。</p>
+    <p>© 2026 K&#39;s Apps</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var DAY = 86400000, HORIZON = 365;
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  function add(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  function between(a, b) { return Math.round((b - a) / DAY); }
+  function short(d) { return d.getFullYear() + '/' + (d.getMonth() + 1) + '/' + d.getDate(); }
+  function pct(n) { return Math.max(0, Math.min(1, n / HORIZON)) * 100 + '%'; }
+  function remaining(n) { return n < 0 ? (-n) + '日過ぎています' : n === 0 ? '今日まで' : 'あと' + n + '日'; }
+  var LABEL = { expired: '期限切れ', action: '手続きの時期', soon: '30日以内', ok: 'まだ先' };
+  var MARK = { expired: '⚠', action: '★', soon: '△', ok: '・' };
+
+  var ruler = document.getElementById('ruler');
+  if (!ruler) return;
+
+  // 月の目盛り
+  var scale = ruler.querySelector('.scale');
+  var m = new Date(today.getFullYear(), today.getMonth() + 1, 1);
+  while (between(today, m) <= HORIZON) {
+    var tick = document.createElement('div');
+    var jan = m.getMonth() === 0;
+    tick.className = 'tick' + (jan ? ' year' : '') + (m.getMonth() % 2 === 1 && !jan ? ' odd' : '');
+    tick.style.left = pct(between(today, m));
+    var label = document.createElement('span');
+    label.textContent = jan ? m.getFullYear() + '年' : (m.getMonth() + 1) + '月';
+    tick.appendChild(label);
+    if (between(today, m) < HORIZON - 14) scale.appendChild(tick);
+    m = new Date(m.getFullYear(), m.getMonth() + 1, 1);
+  }
+
+  // 書類の帯
+  var shareLines = [];
+  var rows = ruler.querySelectorAll('li');
+  for (var i = 0; i < rows.length; i++) {
+    var li = rows[i];
+    var expiry;
+    if (li.dataset.fixed) {
+      var md = li.dataset.fixed.split('-');
+      expiry = new Date(today.getFullYear(), +md[0] - 1, +md[1]);
+      if (expiry < today) expiry = new Date(today.getFullYear() + 1, +md[0] - 1, +md[1]);
+    } else {
+      expiry = add(today, +li.dataset.days);
+    }
+    var lead = +li.dataset.lead;
+    var start = lead > 0 ? add(expiry, -lead) : null;
+    var left = between(today, expiry);
+    var st = left < 0 ? 'expired' : (start && today >= start) ? 'action' : left <= 30 ? 'soon' : 'ok';
+
+    var stEl = li.querySelector('.st');
+    stEl.className = 'st ' + st;
+    stEl.textContent = LABEL[st];
+    li.querySelector('.date').textContent = short(expiry) + 'まで';
+    li.querySelector('.left').textContent = remaining(left);
+
+    var bar = li.querySelector('.bar');
+    bar.textContent = '';
+    bar.style.setProperty('--i', i);
+    if (start && between(today, start) < HORIZON) {
+      var win = document.createElement('i');
+      win.className = 'win' + (st === 'action' ? ' action' : '');
+      var from = Math.max(0, between(today, start));
+      win.style.left = pct(from);
+      win.style.width = 'calc(' + pct(Math.min(left, HORIZON)) + ' - ' + pct(from) + ')';
+      win.style.setProperty('--i', i);
+      bar.appendChild(win);
+    }
+    var end = document.createElement('i');
+    if (left <= HORIZON) {
+      end.className = 'end ' + st;
+      end.style.left = pct(left);
+    } else {
+      end.className = 'beyond';
+    }
+    end.style.setProperty('--i', i);
+    bar.appendChild(end);
+
+    if (li.parentNode === ruler.querySelector('ul')) {
+      var name = li.querySelector('.name').textContent;
+      shareLines.push({ expiry: expiry, text: MARK[st] + name + '：' + short(expiry) + 'まで（' + remaining(left) + '・' + LABEL[st] + '）' +
+        (start && st === 'ok' ? '／手続きは' + short(start) + 'から' : '') });
+    }
+  }
+  ruler.classList.add('play');
+
+  var share = document.getElementById('share');
+  if (share) {
+    shareLines.sort(function (a, b) { return a.expiry - b.expiry; });
+    share.textContent = '【親の期限ノート】' + short(today) + ' 時点\n\n■ 母（さいたま市）\n' +
+      shareLines.map(function (l) { return l.text; }).join('\n');
+  }
+})();
+</script>
+</body>
+</html>
