@@ -20,6 +20,6 @@ GitHub Pages の CORS 許可(`Access-Control-Allow-Origin: *`)を使って
 設定の画面と「お客様が使うリンクを置く」の部品をそのまま描き、見本の PDF は本番と同じ
 `buildSettingsSample()` で作った。
 
-`2026-12-23/1-feature.png`、`3-buyer.png`〜`7-accounting.png` は、特集メディアとデスクトップの2〜6枚目
-(番号は掲載ページで並ぶ順)。ks-receipt の画面の部品に見本のデータを入れて描き、書類は本番と同じ
+`2026-12-23/1-feature.png`、`3-buyer.png`〜`7-accounting.png` は、特集メディアとデスクトップの2〜6枚目、
+`8-phone-buyer.png`〜`10-phone-history.png` はモバイルの1〜3枚目(番号は掲載ページで並ぶ順)。ks-receipt の画面の部品に見本のデータを入れて描き、書類は本番と同じ
 PDF の関数で作った。
