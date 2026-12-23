@@ -15,3 +15,7 @@ GitHub Pages の CORS 許可(`Access-Control-Allow-Origin: *`)を使って
 `2026-10-16/` の2枚(特集メディア・購入者ページ)は、事業ドキュメント側
 `shopify-receipt/05_集客/リスティング改訂案_2026-10-16/` の生成スクリプトで作ったもの
 (領収書の紙面は本番と同じ `generateReceiptPdf()` で生成)。
+
+`2026-12-23/screenshot-setup.png` は、初期設定の手順の画像(デスクトップの1枚目)。ks-receipt の
+設定の画面と「お客様が使うリンクを置く」の部品をそのまま描き、見本の PDF は本番と同じ
+`buildSettingsSample()` で作った。
