@@ -1,0 +1,159 @@
+/* 親の期限ノート 紹介ページ（ks-apps.org/oyakigen/）
+   色はアプリと同じ。紙・藍・罫・朱。目立たせるのは物差しだけ。 */
+:root{
+  --paper:#ffffff;
+  --ai:#22325a;
+  --ink:#1d2333;
+  --rule:#c9d5e3;
+  --rule-soft:#edf2f7;
+  --shu:#c23b22;
+  --shu-soft:#f6ddd7;
+  --yamabuki:#8f6a00;
+  --nezumi:#5d6880;
+  --mincho:"Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","Noto Serif JP","BIZ UDPMincho",serif;
+  --gothic:"Hiragino Sans","Hiragino Kaku Gothic ProN","BIZ UDPGothic","Yu Gothic UI","Yu Gothic","Noto Sans JP","Meiryo",system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--gothic);font-size:17px;line-height:1.9;
+  font-feature-settings:"palt" 0;
+}
+a{color:var(--ai);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ai);outline-offset:3px;border-radius:2px}
+
+.page{max-width:58rem;margin:0 auto;padding:0 22px}
+/* 本文の行の長さは40字前後に抑え、左端は物差し・表とそろえる */
+.page > p,.page > dl,.page > ul,.page > ol,.page > .scan,.page > .share,.page > .answer{max-width:40em}
+
+/* 頭 */
+.masthead{border-bottom:2px solid var(--ai);padding:18px 0 14px}
+.masthead .page{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.app{display:flex;align-items:center;gap:10px;color:var(--ai);text-decoration:none;font-family:var(--mincho);font-weight:600;font-size:20px;letter-spacing:.04em}
+.app svg{flex:none;border-radius:7px}
+.maker{font-size:14px;color:var(--nezumi);text-decoration:none}
+.maker:hover{text-decoration:underline}
+
+/* 見出しと本文 */
+h1,h2,h3{font-family:var(--mincho);color:var(--ai);font-weight:600;letter-spacing:.03em}
+h1{font-size:clamp(27px,5.2vw,40px);line-height:1.45;margin:0 0 18px;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:clamp(21px,3.4vw,25px);line-height:1.5;margin:0 0 14px}
+h3{font-size:18px;line-height:1.55;margin:28px 0 6px}
+p{margin:0 0 1em}
+.lede{font-size:18px;max-width:34em;margin:0 0 32px}
+.muted{color:var(--nezumi)}
+.small{font-size:14px;line-height:1.8}
+section{padding:44px 0;border-top:1px solid var(--rule)}
+.hero{padding-top:44px;padding-bottom:36px}
+ul.plain{margin:0 0 1em;padding:0 0 0 1.2em}
+ul.plain li{margin:0 0 .35em}
+
+/* 物差し（見せ場） */
+.ruler{margin:0;padding:0}
+.ruler .scale{position:relative;height:42px;border-bottom:1px solid var(--rule);margin:0 0 4px}
+.scale .tick{position:absolute;bottom:0;width:0;border-left:1px solid var(--rule);height:7px}
+.scale .tick.year{border-left-color:var(--ai);height:36px}
+.scale .tick span{position:absolute;left:3px;bottom:7px;font-size:12px;line-height:1;color:var(--nezumi);white-space:nowrap;font-variant-numeric:tabular-nums}
+.scale .tick.year span{color:var(--ai);bottom:24px}
+.scale .today{position:absolute;left:0;bottom:7px;font-size:12px;line-height:1;color:var(--ai)}
+.ruler .who{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ai);padding:18px 0 4px}
+.ruler .who b{font-family:var(--mincho);font-size:19px;color:var(--ai);font-weight:600}
+.ruler .who span{font-size:14px;color:var(--nezumi)}
+.ruler ul{list-style:none;margin:0;padding:0}
+.ruler li{border-bottom:1px solid var(--rule);padding:10px 0 9px}
+.ruler .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ruler .name{font-size:16px;font-weight:600}
+.ruler .when{font-size:14px;color:var(--nezumi);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ruler .st{font-weight:600;margin-right:.6em}
+.st.action,.st.expired{color:var(--shu)}
+.st.soon{color:var(--yamabuki)}
+.st.ok{color:var(--nezumi)}
+.bar{position:relative;height:16px;margin-top:6px}
+.bar::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:var(--rule)}
+.bar .win{position:absolute;top:3px;height:10px;border-radius:3px;background:var(--rule-soft);transform-origin:left center}
+.bar .win.action{background:var(--shu-soft)}
+.bar .end{position:absolute;top:0;width:3px;height:16px;margin-left:-1px;background:var(--nezumi)}
+.bar .end.action,.bar .end.expired{background:var(--shu)}
+.bar .end.soon{background:var(--yamabuki)}
+.bar .beyond{position:absolute;right:1px;top:3px;width:9px;height:9px;border-top:2px solid var(--nezumi);border-right:2px solid var(--nezumi);transform:rotate(45deg)}
+.ruler figcaption{font-size:14px;color:var(--nezumi);margin-top:14px;line-height:1.8}
+.ruler figcaption i{display:inline-block;width:22px;height:9px;border-radius:2px;vertical-align:0;margin:0 3px 0 0;font-style:normal}
+.ruler figcaption i.k-action{background:var(--shu-soft)}
+.ruler figcaption i.k-later{background:var(--rule-soft);outline:1px solid var(--rule)}
+.ruler figcaption i.k-end{width:3px;height:14px;background:var(--shu);vertical-align:-2px;margin-left:.6em}
+
+@media (prefers-reduced-motion:no-preference){
+  .ruler.play .win{animation:grow .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0) * 90ms + 150ms)}
+  .ruler.play .end,.ruler.play .beyond{animation:show .3s ease-out both;animation-delay:calc(var(--i,0) * 90ms + 700ms)}
+}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+
+@media (max-width:560px){
+  .scale .tick.odd span{display:none}
+}
+
+/* 申し込みの行 */
+.cta{margin:30px 0 0;padding:18px 0 0;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}
+.cta p{margin:0}
+.button{display:inline-block;background:var(--ai);color:#fff;text-decoration:none;font-weight:600;padding:11px 22px;border-radius:4px;font-size:16px;line-height:1.5}
+.button:hover{background:#18244a}
+
+/* 表（帳面の罫） */
+.table-wrap{overflow-x:auto;margin:0 0 1em}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.7}
+caption{caption-side:bottom;text-align:left;font-size:14px;color:var(--nezumi);padding-top:10px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule)}
+thead th{border-bottom:2px solid var(--ai);color:var(--ai);font-weight:600;font-size:14.5px}
+tbody th{font-weight:600}
+td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media (max-width:600px){
+  table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}
+  table.stack th,table.stack td{display:block;border:none;padding:2px 0}
+  table.stack tbody th{color:var(--ai);font-size:16px;padding-bottom:4px}
+  table.stack td[data-label]::before{content:attr(data-label) "：";color:var(--nezumi);font-size:13.5px}
+  table.stack tbody tr:first-child{border-top:2px solid var(--ai)}
+  .answer{font-size:17px}
+}
+
+/* 読み取りの見本 */
+.scan{border:1px solid var(--rule);padding:18px 20px;margin:0 0 18px;max-width:30em;font-family:var(--mincho);font-size:16px;line-height:2}
+.scan .hit{border-bottom:2px solid var(--shu)}
+.picked{font-size:16px;margin:0 0 1.2em}
+.picked b{color:var(--ai)}
+
+/* 共有の見本 */
+.share{background:var(--rule-soft);padding:16px 20px;margin:0 0 1em;max-width:32em;font-size:15.5px;line-height:1.9;white-space:pre-wrap;font-family:var(--gothic)}
+
+/* 定義の一覧 */
+dl.qa dt{font-weight:600;color:var(--ai);margin:22px 0 4px}
+dl.qa dt:first-child{margin-top:0}
+dl.qa dd{margin:0}
+dl.kv{display:grid;grid-template-columns:9.5em 1fr;margin:0;border-top:1px solid var(--rule)}
+dl.kv dt,dl.kv dd{margin:0;padding:12px 0;border-bottom:1px solid var(--rule)}
+dl.kv dt{color:var(--nezumi);font-size:15px;padding-right:14px}
+@media (max-width:560px){
+  dl.kv{grid-template-columns:1fr}
+  dl.kv dt{border-bottom:none;padding-bottom:0}
+}
+
+/* 記事と規約 */
+.doc{padding-top:40px;padding-bottom:56px}
+.doc h2{margin-top:44px;padding-top:24px;border-top:1px solid var(--rule)}
+.doc .meta{font-size:14px;color:var(--nezumi);margin:0 0 28px}
+.doc ol{padding-left:1.4em}
+.doc ol li,.doc ul li{margin:0 0 .4em}
+.answer{border-left:3px solid var(--ai);padding:2px 0 2px 16px;margin:0 0 1.4em;font-size:18px}
+.sources{font-size:14.5px;line-height:1.8}
+.sources li{margin:0 0 .5em;word-break:break-all}
+.app-note{margin-top:44px;padding:20px 0 0;border-top:2px solid var(--ai)}
+
+/* 足 */
+footer{border-top:1px solid var(--rule);padding:26px 0 48px;font-size:14px;color:var(--nezumi);line-height:1.9}
+footer ul{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px}
+footer a{color:var(--nezumi)}
+footer p{margin:0}
